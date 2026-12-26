@@ -29,7 +29,7 @@
 </div>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=MohdAyaanAnsari&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=8b949e" alt="Arhan's GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=MohdAyaanAnsari&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=8b949e" alt="Ayaan's GitHub Stats" width="48%" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MohdAyaanansari&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=8b949e&langs_count=6" alt="Top Languages" width="48%" />
 </p>
 
